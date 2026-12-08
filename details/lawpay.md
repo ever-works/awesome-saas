@@ -1,0 +1,11 @@
+## Pricing
+
+Paid.
+
+## Links
+
+- Website: <https://www.lawpay.com/>
+
+## Listed in
+
+- [Awesome Legal Tech](https://legal-tech.ever.works/item/lawpay)

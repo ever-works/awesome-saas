@@ -1,0 +1,14 @@
+## Pricing
+
+Open Source.
+
+## Links
+
+- Website: <https://external-secrets.io/>
+- Repository: <https://github.com/external-secrets/external-secrets>
+
+License: Apache-2.0.
+
+## Listed in
+
+- [Awesome Secrets Management](https://secrets-management.ever.works/item/external-secrets-operator)
