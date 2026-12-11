@@ -3,7 +3,7 @@
 A curated directory of SaaS and business software across 100 categories, from CRM, help desk and accounting to developer infrastructure and AI tools. Each item links to the category directory that covers it in depth.
 
 
-> **5,507 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
+> **5,508 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
 
 ## 📑 Categories
 
@@ -95,7 +95,7 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [Secrets Management](categories/secrets-management.md) (42)
 - [Session Replay](categories/session-replay.md) (12)
 - [SMS APIs](categories/sms-apis.md) (37)
-- [Social Media Tools](categories/social-media-tools.md) (18)
+- [Social Media Tools](categories/social-media-tools.md) (19)
 - [Survey Tools](categories/survey-tools.md) (11)
 - [Test Management](categories/test-management.md) (30)
 - [Text-to-Speech](categories/text-to-speech.md) (92)
