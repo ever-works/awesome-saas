@@ -3,7 +3,7 @@
 A curated directory of SaaS and business software across 100 categories, from CRM, help desk and accounting to developer infrastructure and AI tools. Each item links to the category directory that covers it in depth.
 
 
-> **5,511 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
+> **5,513 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
 
 ## 📑 Categories
 
@@ -44,7 +44,7 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [Engineering Metrics](categories/engineering-metrics.md) (23)
 - [ERP](categories/erp.md) (73)
 - [Error Tracking](categories/error-tracking.md) (13)
-- [Event Management](categories/event-management.md) (58)
+- [Event Management](categories/event-management.md) (59)
 - [Expense Management](categories/expense-management.md) (19)
 - [Feature Flags](categories/feature-flags.md) (37)
 - [Field Service](categories/field-service.md) (19)
@@ -95,7 +95,7 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [Secrets Management](categories/secrets-management.md) (42)
 - [Session Replay](categories/session-replay.md) (12)
 - [SMS APIs](categories/sms-apis.md) (37)
-- [Social Media Tools](categories/social-media-tools.md) (21)
+- [Social Media Tools](categories/social-media-tools.md) (22)
 - [Survey Tools](categories/survey-tools.md) (11)
 - [Test Management](categories/test-management.md) (30)
 - [Text-to-Speech](categories/text-to-speech.md) (92)
