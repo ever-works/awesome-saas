@@ -3,7 +3,7 @@
 
 [⬅ Back to the full list](../README.md) · 21 items · [Browse on the website](https://saas.ever.works)
 
-- [60db](https://60db.ai/) - AI voice platform with text to speech and speech to text in 40+ languages, a library of about 250 voices, real-time transcription with diarization, voice cloning and SIP telephony for voice agents. Freemium with paid plans. ([Read more](../details/60db.md)) `Freemium` `API` `AI-Powered` `Paid`
+- [60db](https://60db.ai/) - AI voice platform with text to speech in 30 languages, speech to text in 40+ languages, a library of about 250 voices, real-time transcription with diarization, voice cloning and SIP telephony for voice agents. Freemium with paid plans. ([Read more](../details/60db.md)) `Freemium` `API` `AI-Powered` `Paid`
 - [Amazon Transcribe](https://aws.amazon.com/transcribe) - Amazon Transcribe is an automatic speech recognition service that converts speech to text with features like speaker identification and custom vocabularies. Part of AWS, pay-as-you-go with free tier. ([Read more](../details/amazon-transcribe.md)) `API` `Freemium`
 - [Bland AI](https://bland.ai/) - Bland AI offers an API for building AI phone agents that can handle inbound and outbound calls with sub-second latency. It is aimed at developers automating phone-based workflows. Pricing is per-minute with a free trial. ([Read more](../details/bland-ai.md)) `API` `AI-Powered` `Paid`
 - [Cartesia](https://cartesia.ai/) - Cartesia provides real-time speech synthesis and recognition models, including the Sonic TTS model, optimized for low-latency voice applications. They offer API access for developers building voice agents. Pricing is usage-based with a free tier. ([Read more](../details/cartesia.md)) `API` `AI-Powered` `Freemium`
