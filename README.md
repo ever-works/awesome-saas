@@ -3,7 +3,7 @@
 A curated directory of SaaS and business software across 100 categories, from CRM, help desk and accounting to developer infrastructure and AI tools. Each item links to the category directory that covers it in depth.
 
 
-> **5,516 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
+> **5,517 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
 
 ## 📑 Categories
 
@@ -32,7 +32,7 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [Compliance Automation](categories/compliance-automation.md) (12)
 - [Construction Software](categories/construction-software.md) (59)
 - [Contact Center](categories/contact-center.md) (22)
-- [Creator Tools](categories/creator-tools.md) (23)
+- [Creator Tools](categories/creator-tools.md) (24)
 - [CRM](categories/crm.md) (85)
 - [Customer Data Platforms](categories/customer-data-platforms.md) (21)
 - [Customer Feedback](categories/customer-feedback.md) (41)
