@@ -3,12 +3,12 @@
 A curated directory of SaaS and business software across 100 categories, from CRM, help desk and accounting to developer infrastructure and AI tools. Each item links to the category directory that covers it in depth.
 
 
-> **5,519 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
+> **5,520 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
 
 ## 📑 Categories
 
 - [A/B Testing](categories/a-b-testing.md) (29)
-- [Accounting Software](categories/accounting-software.md) (24)
+- [Accounting Software](categories/accounting-software.md) (25)
 - [Affiliate Marketing](categories/affiliate-marketing.md) (23)
 - [Agent Sandboxes](categories/agent-sandboxes.md) (24)
 - [Agentic Payments](categories/agentic-payments.md) (683)
