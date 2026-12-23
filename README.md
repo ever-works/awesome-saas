@@ -3,7 +3,7 @@
 A curated directory of SaaS and business software across 100 categories, from CRM, help desk and accounting to developer infrastructure and AI tools. Each item links to the category directory that covers it in depth.
 
 
-> **5,520 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
+> **5,522 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
 
 ## 📑 Categories
 
@@ -77,14 +77,14 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [Notification Infrastructure](categories/notification-infrastructure.md) (18)
 - [Object Storage](categories/object-storage.md) (141)
 - [PaaS](categories/paas.md) (19)
-- [Payroll](categories/payroll.md) (14)
+- [Payroll](categories/payroll.md) (15)
 - [PDF Tools](categories/pdf-tools.md) (23)
 - [Personal Finance](categories/personal-finance.md) (21)
 - [Podcasting](categories/podcasting.md) (21)
 - [POS Systems](categories/pos-systems.md) (45)
 - [Presentation Tools](categories/presentation-tools.md) (20)
 - [Product Tours](categories/product-tours.md) (21)
-- [Project Management](categories/project-management.md) (60)
+- [Project Management](categories/project-management.md) (61)
 - [Property Management](categories/property-management.md) (21)
 - [Remote Team Tools](categories/remote-team-tools.md) (121)
 - [Restaurant Software](categories/restaurant-software.md) (16)
