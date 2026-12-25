@@ -3,7 +3,7 @@
 A curated directory of SaaS and business software across 100 categories, from CRM, help desk and accounting to developer infrastructure and AI tools. Each item links to the category directory that covers it in depth.
 
 
-> **5,527 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
+> **5,528 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
 
 ## 📑 Categories
 
@@ -17,7 +17,7 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [AI Design Tools](categories/ai-design-tools.md) (24)
 - [AI Governance](categories/ai-governance.md) (585)
 - [AI Meeting Assistants](categories/ai-meeting-assistants.md) (39)
-- [AI Sales Tools](categories/ai-sales-tools.md) (17)
+- [AI Sales Tools](categories/ai-sales-tools.md) (18)
 - [AI Search APIs](categories/ai-search-apis.md) (46)
 - [AI Testing Tools](categories/ai-testing-tools.md) (552)
 - [AI Voice Agents](categories/ai-voice-agents.md) (21)
