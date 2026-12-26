@@ -3,7 +3,7 @@
 
 [⬅ Back to the full list](../README.md) · 552 items · [Browse on the website](https://saas.ever.works)
 
-- [12happy](https://12happy.com) - 12happy is a free uptime service monitoring with status page for your product. Apps for both iOS and Android, notifications via Slack, Telegram and E-mail. Various locations. Free plan includes 50 monitors checked every 5 minutes. It is a freemium, cloud-hosted uptime monitoring service. ([Read more](../details/12happy.md)) `Freemium` `Uptime` `Cloud`
+- [12happy](https://www.12hpy.com/) - 12happy is a free uptime service monitoring with status page for your product. Apps for both iOS and Android, notifications via Slack, Telegram and E-mail. Various locations. Free plan includes 50 monitors checked every 5 minutes. It is a freemium, cloud-hosted uptime monitoring service. ([Read more](../details/12happy.md)) `Freemium` `Uptime` `Cloud`
 - [Ably](https://ably.com) - Ably is a realtime messaging service with presence, persistence, and guaranteed delivery. The free plan includes 3 million messages per month, 100 peak connections, and 100 peak channels. It is a freemium, cloud-hosted realtime messaging platform. ([Read more](../details/ably.md)) `Freemium` `Cloud` `API`
 - [Abstract API](https://www.abstractapi.com/) - API suite for various use cases, including IP geolocation, phone number validation, or email validation. ([Read more](../details/abstract-api.md)) `API` `Free Plan`
 - [Accesserty Pulse](https://accesserty.com) - Accesserty Pulse monitors interaction signals and detectable accessibility risks on live websites. Free plans for everyone and 14-day Pro trial. It is a freemium, cloud-hosted accessibility monitoring service. ([Read more](../details/accesserty-pulse.md)) `Freemium` `Cloud` `Monitoring`

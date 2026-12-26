@@ -3,7 +3,7 @@
 A curated directory of SaaS and business software across 100 categories, from CRM, help desk and accounting to developer infrastructure and AI tools. Each item links to the category directory that covers it in depth.
 
 
-> **5,528 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
+> **5,534 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
 
 ## 📑 Categories
 
@@ -14,7 +14,7 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [Agentic Payments](categories/agentic-payments.md) (683)
 - [AI Agent Builders](categories/ai-agent-builders.md) (74)
 - [AI Customer Support](categories/ai-customer-support.md) (21)
-- [AI Design Tools](categories/ai-design-tools.md) (24)
+- [AI Design Tools](categories/ai-design-tools.md) (28)
 - [AI Governance](categories/ai-governance.md) (585)
 - [AI Meeting Assistants](categories/ai-meeting-assistants.md) (39)
 - [AI Sales Tools](categories/ai-sales-tools.md) (18)
@@ -51,7 +51,7 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [FinOps](categories/finops.md) (39)
 - [Fleet Management](categories/fleet-management.md) (23)
 - [Form Builders](categories/form-builders.md) (22)
-- [GEO Tools](categories/geo-tools.md) (108)
+- [GEO Tools](categories/geo-tools.md) (109)
 - [GPU Clouds](categories/gpu-clouds.md) (58)
 - [Headless CMS](categories/headless-cms.md) (20)
 - [Help Desk](categories/help-desk.md) (22)
@@ -95,7 +95,7 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [Secrets Management](categories/secrets-management.md) (42)
 - [Session Replay](categories/session-replay.md) (12)
 - [SMS APIs](categories/sms-apis.md) (37)
-- [Social Media Tools](categories/social-media-tools.md) (22)
+- [Social Media Tools](categories/social-media-tools.md) (23)
 - [Survey Tools](categories/survey-tools.md) (11)
 - [Test Management](categories/test-management.md) (30)
 - [Text-to-Speech](categories/text-to-speech.md) (92)

@@ -1,6 +1,6 @@
 ## Overview
 
-12happy checks websites, APIs, servers and cron jobs and alerts you when one goes down. Every failure is confirmed from a second location before anyone is alerted.
+12happy checks websites, APIs, servers and cron jobs and alerts you when one goes down. By default a failure is confirmed from a second location before anyone is alerted.
 
 ## Features
 
