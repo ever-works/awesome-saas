@@ -3,7 +3,7 @@
 A curated directory of SaaS and business software across 100 categories, from CRM, help desk and accounting to developer infrastructure and AI tools. Each item links to the category directory that covers it in depth.
 
 
-> **5,534 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
+> **5,538 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
 
 ## 📑 Categories
 
@@ -30,7 +30,7 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [Changelog Tools](categories/changelog-tools.md) (23)
 - [Community Platforms](categories/community-platforms.md) (62)
 - [Compliance Automation](categories/compliance-automation.md) (12)
-- [Construction Software](categories/construction-software.md) (59)
+- [Construction Software](categories/construction-software.md) (60)
 - [Contact Center](categories/contact-center.md) (22)
 - [Creator Tools](categories/creator-tools.md) (27)
 - [CRM](categories/crm.md) (85)
@@ -52,7 +52,7 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [Fleet Management](categories/fleet-management.md) (23)
 - [Form Builders](categories/form-builders.md) (22)
 - [GEO Tools](categories/geo-tools.md) (109)
-- [GPU Clouds](categories/gpu-clouds.md) (58)
+- [GPU Clouds](categories/gpu-clouds.md) (59)
 - [Headless CMS](categories/headless-cms.md) (20)
 - [Help Desk](categories/help-desk.md) (22)
 - [Hotel Software](categories/hotel-software.md) (24)
@@ -95,13 +95,13 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [Secrets Management](categories/secrets-management.md) (42)
 - [Session Replay](categories/session-replay.md) (12)
 - [SMS APIs](categories/sms-apis.md) (37)
-- [Social Media Tools](categories/social-media-tools.md) (23)
+- [Social Media Tools](categories/social-media-tools.md) (24)
 - [Survey Tools](categories/survey-tools.md) (11)
 - [Test Management](categories/test-management.md) (30)
 - [Text-to-Speech](categories/text-to-speech.md) (92)
 - [To-Do Apps](categories/to-do-apps.md) (14)
 - [Transactional Email](categories/transactional-email.md) (114)
-- [Uptime Monitoring](categories/uptime-monitoring.md) (149)
+- [Uptime Monitoring](categories/uptime-monitoring.md) (150)
 - [VoIP](categories/voip.md) (11)
 - [VPS Hosting](categories/vps-hosting.md) (17)
 - [Webhooks](categories/webhooks.md) (7)
