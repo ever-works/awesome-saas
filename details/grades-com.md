@@ -14,7 +14,7 @@ Grades.com is review management software for businesses, multi-location brands a
 
 ## Pricing
 
-Paid. Starter is $29 per location a month, Pro $149 a month and Premium $399 a month. 14-day free trial of Pro, no card needed.
+Paid. Starter is $29 per location a month, Pro $149 a month plus $75 per extra location, and Premium $399 a month plus $199 per extra location. Extra locations cost less from the 21st. 14-day free trial of Pro, no card needed.
 
 ## Links
 
