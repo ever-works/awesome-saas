@@ -3,7 +3,7 @@
 A curated directory of SaaS and business software across 100 categories, from CRM, help desk and accounting to developer infrastructure and AI tools. Each item links to the category directory that covers it in depth.
 
 
-> **5,543 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
+> **5,551 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
 
 ## 📑 Categories
 
@@ -14,12 +14,12 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [Agentic Payments](categories/agentic-payments.md) (683)
 - [AI Agent Builders](categories/ai-agent-builders.md) (74)
 - [AI Customer Support](categories/ai-customer-support.md) (22)
-- [AI Design Tools](categories/ai-design-tools.md) (29)
+- [AI Design Tools](categories/ai-design-tools.md) (30)
 - [AI Governance](categories/ai-governance.md) (585)
 - [AI Meeting Assistants](categories/ai-meeting-assistants.md) (39)
 - [AI Sales Tools](categories/ai-sales-tools.md) (18)
 - [AI Search APIs](categories/ai-search-apis.md) (46)
-- [AI Testing Tools](categories/ai-testing-tools.md) (552)
+- [AI Testing Tools](categories/ai-testing-tools.md) (553)
 - [AI Voice Agents](categories/ai-voice-agents.md) (21)
 - [AI Writing Tools](categories/ai-writing-tools.md) (28)
 - [API Gateways](categories/api-gateways.md) (33)
@@ -32,11 +32,11 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [Compliance Automation](categories/compliance-automation.md) (12)
 - [Construction Software](categories/construction-software.md) (60)
 - [Contact Center](categories/contact-center.md) (22)
-- [Creator Tools](categories/creator-tools.md) (27)
+- [Creator Tools](categories/creator-tools.md) (28)
 - [CRM](categories/crm.md) (85)
 - [Customer Data Platforms](categories/customer-data-platforms.md) (21)
 - [Customer Feedback](categories/customer-feedback.md) (41)
-- [Document Management](categories/document-management.md) (63)
+- [Document Management](categories/document-management.md) (64)
 - [E-commerce Platforms](categories/e-commerce-platforms.md) (21)
 - [E-Signature](categories/e-signature.md) (21)
 - [Email Marketing](categories/email-marketing.md) (16)
@@ -63,7 +63,7 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [Inventory Management](categories/inventory-management.md) (16)
 - [Invoicing](categories/invoicing.md) (17)
 - [ITSM](categories/itsm.md) (21)
-- [Lead Generation](categories/lead-generation.md) (18)
+- [Lead Generation](categories/lead-generation.md) (19)
 - [Legal Tech](categories/legal-tech.md) (20)
 - [Link in Bio](categories/link-in-bio.md) (29)
 - [Live Chat](categories/live-chat.md) (16)
@@ -78,7 +78,7 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [Object Storage](categories/object-storage.md) (141)
 - [PaaS](categories/paas.md) (19)
 - [Payroll](categories/payroll.md) (15)
-- [PDF Tools](categories/pdf-tools.md) (25)
+- [PDF Tools](categories/pdf-tools.md) (26)
 - [Personal Finance](categories/personal-finance.md) (21)
 - [Podcasting](categories/podcasting.md) (21)
 - [POS Systems](categories/pos-systems.md) (45)
@@ -88,7 +88,7 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [Property Management](categories/property-management.md) (21)
 - [Remote Team Tools](categories/remote-team-tools.md) (121)
 - [Restaurant Software](categories/restaurant-software.md) (16)
-- [Review Management](categories/review-management.md) (20)
+- [Review Management](categories/review-management.md) (21)
 - [RMM](categories/rmm.md) (174)
 - [Sales Engagement](categories/sales-engagement.md) (16)
 - [Screen Recorders](categories/screen-recorders.md) (18)
@@ -105,7 +105,7 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [VoIP](categories/voip.md) (11)
 - [VPS Hosting](categories/vps-hosting.md) (17)
 - [Webhooks](categories/webhooks.md) (7)
-- [Website Builders](categories/website-builders.md) (19)
+- [Website Builders](categories/website-builders.md) (20)
 - [WhatsApp Business](categories/whatsapp-business.md) (24)
 
 
