@@ -3,7 +3,7 @@
 A curated directory of SaaS and business software across 100 categories, from CRM, help desk and accounting to developer infrastructure and AI tools. Each item links to the category directory that covers it in depth.
 
 
-> **5,553 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
+> **5,555 items in 100 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [saas.ever.works](https://saas.ever.works).
 
 ## 📑 Categories
 
@@ -36,7 +36,7 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [CRM](categories/crm.md) (85)
 - [Customer Data Platforms](categories/customer-data-platforms.md) (21)
 - [Customer Feedback](categories/customer-feedback.md) (41)
-- [Document Management](categories/document-management.md) (64)
+- [Document Management](categories/document-management.md) (65)
 - [E-commerce Platforms](categories/e-commerce-platforms.md) (21)
 - [E-Signature](categories/e-signature.md) (21)
 - [Email Marketing](categories/email-marketing.md) (16)
@@ -57,7 +57,7 @@ A curated directory of SaaS and business software across 100 categories, from CR
 - [Help Desk](categories/help-desk.md) (22)
 - [Hotel Software](categories/hotel-software.md) (24)
 - [HR Software](categories/hr-software.md) (16)
-- [Identity Verification](categories/identity-verification.md) (22)
+- [Identity Verification](categories/identity-verification.md) (23)
 - [Incident Management](categories/incident-management.md) (39)
 - [Internal Tools](categories/internal-tools.md) (84)
 - [Inventory Management](categories/inventory-management.md) (16)
